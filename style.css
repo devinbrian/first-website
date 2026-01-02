@@ -1,0 +1,145 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: linear-gradient(135deg, #2563eb, #1e40af);
+  min-height: 100vh;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.card {
+  background: white;
+  padding: 40px;
+  width: 100%;
+  max-width: 420px;
+  border-radius: 16px;
+  text-align: center;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+}
+
+h1 {
+  margin-top: 0;
+  color: #1e40af;
+}
+
+.subtitle {
+  color: #475569;
+  margin-bottom: 25px;
+}
+
+button {
+  padding: 12px 24px;
+  background-color: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #1e40af;
+}
+
+.status {
+  margin-top: 20px;
+  font-size: 14px;
+  color: #64748b;
+}
+
+/* RESPONSIVE */
+@media (max-width: 480px) {
+  .card {
+    margin: 20px;
+    padding: 30px;
+  }
+}
+
+section {
+  margin-bottom: 30px;
+}
+
+.about {
+  border-top: 1px solid #e5e7eb;
+  padding-top: 20px;
+}
+
+.about h2 {
+  font-size: 18px;
+  color: #1e40af;
+  margin-bottom: 10px;
+}
+
+.about p {
+  font-size: 14px;
+  color: #475569;
+  line-height: 1.6;
+}
+
+.skills {
+  border-top: 1px solid #e5e7eb;
+  padding-top: 20px;
+}
+
+.skills h2 {
+  font-size: 18px;
+  color: #1e40af;
+  margin-bottom: 10px;
+}
+
+.skills ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.skills li {
+  background: #f1f5f9;
+  margin-bottom: 8px;
+  padding: 10px 14px;
+  border-radius: 8px;
+  font-size: 14px;
+  color: #334155;
+}
+
+.contact {
+  border-top: 1px solid #e5e7eb;
+  padding-top: 20px;
+}
+
+.contact h2 {
+  font-size: 18px;
+  color: #1e40af;
+  margin-bottom: 10px;
+}
+
+.contact p {
+  font-size: 14px;
+  color: #475569;
+  margin-bottom: 15px;
+}
+
+.contact-links {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+}
+
+.contact-links a {
+  text-decoration: none;
+  background: #2563eb;
+  color: white;
+  padding: 8px 14px;
+  border-radius: 8px;
+  font-size: 13px;
+}
+
+.contact-links a:hover {
+  background: #1e40af;
+}
